@@ -19,8 +19,7 @@ It generates:
 6. [Examples](#examples)
 7. [Edge Cases & Notes](#edge-cases--notes)
 8. [Troubleshooting](#troubleshooting)
-9. [Unit Test Suggestions](#unit-test-suggestions)
-10. [File Locations](#file-locations)
+9. [File Locations](#file-locations)
 
 ---
 
@@ -389,36 +388,6 @@ If `skip_if_no_refs = true` → early exit with error.
 | OCR not a list                      | Check `ocr_results_key` matches your OCR output structure.  |
 | False negatives for mixed OCR       | Filter OCR tokens based on `cls_name`.                      |
 | `matching.jsonl` too large          | Rotate, archive, or compress.                               |
-
----
-
-# Unit Test Suggestions
-
-### Normalization
-
-* digits, alphas, mixed, spaces, leading zeros
-
-### Order extraction
-
-* filenames with/without underscores
-
-### Reference extraction
-
-* missing order vs present order
-* suspicious flags
-
-### OCR extraction
-
-* missing entries
-* alternative cls_name patterns
-
-### Matching logic
-
-* exact match
-* partial match
-* dedupe
-* ignored `"parcel_label"`
-* mixed alphanumeric
 
 ---
 
