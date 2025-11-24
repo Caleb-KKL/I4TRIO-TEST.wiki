@@ -420,10 +420,6 @@ If `skip_if_no_refs = true` → early exit with error.
 * ignored `"parcel_label"`
 * mixed alphanumeric
 
-### Full pipeline test
-
-Simulate end-to-end call with mock logger.
-
 ---
 
 # File Locations
